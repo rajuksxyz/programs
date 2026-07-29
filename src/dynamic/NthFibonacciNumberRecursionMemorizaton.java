@@ -1,4 +1,4 @@
-package data_structure_and_algorithm;
+package dynamic;
 
 import java.util.Scanner;
 

@@ -1,4 +1,4 @@
-package data_structure_and_algorithm;
+package dynamic;
 
 import java.util.Scanner;
 
@@ -11,15 +11,13 @@ public class NthFibonacciBottomUp {
     }
 
     private static int nthFib(int n) {
-        if ((n) < 2)
+        if (n < 2)
             return n;
         int[] arr = new int[n+1];
         arr[0]=0;
         arr[1]=1;
-        for(int i = 2; i < n; i++){
-            if(arr[i] != 0){
-              arr[i]= arr[i-1]+ arr[i-2];
-            }
+        for(int i = 2; i <= n; i++){
+            arr[i]= arr[i-1]+ arr[i-2];
         }
         return arr[n];
     }
